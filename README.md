@@ -64,24 +64,22 @@ A photography booking marketplace project focused on connecting customers with p
 
 ## 🤝 Connect With Me
 
+
+<h2 align="center">🤝 Connect With Me</h2>
+
 <p align="center">
-
-<a href="https://github.com/Saicharankulkarni">
-<img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github" />
-</a>
-
-<a href="https://www.linkedin.com/in/kulkarni-sai-charan/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
-</a>
-
-<a href="mailto:saicharankulkarni2006@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-
-<a href="https://www.instagram.com/charan__kulkarni/">
-<img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-</a>
-
+  <a href="https://github.com/Saicharankulkarni">
+    GitHub
+  </a> |
+  <a href="https://www.linkedin.com/in/kulkarni-sai-charan/">
+    LinkedIn
+  </a> |
+  <a href="mailto:saicharankulkarni2006@gmail.com">
+    Gmail
+  </a> |
+  <a href="https://www.instagram.com/charan__kulkarni/">
+    Instagram
+  </a>
 </p>
 
 
