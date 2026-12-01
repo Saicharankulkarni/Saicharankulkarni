@@ -39,6 +39,17 @@
 
 ---
 
+## 💼 Experience
+
+### 📊 Power BI Intern — Cognifyz IT Solutions Pvt. Ltd.
+**August 2026 – September 2026**
+
+- Completed a one-month internship focused on Power BI.
+- Gained exposure to data analysis and visualization.
+- Explored interactive dashboards, reporting and data insights.
+
+📜 [View Internship Details & Certificate](https://github.com/Saicharankulkarni/Cognifyz-PowerBI-Internship)
+
 ## 🚀 Projects
 
 ### 📸 Momentra – Photography Booking Marketplace
@@ -71,23 +82,23 @@ A photography booking marketplace connecting customers with professional photogr
 </p>
 
 ---
-<h2 align="center">🤝 Connect With Me</h2>
 
-<p align="center">
-  <a href="https://github.com/Saicharankulkarni">
-    GitHub
-  </a> |
-  <a href="https://www.linkedin.com/in/kulkarni-sai-charan/">
-    LinkedIn
-  </a> |
+## 🤝 Connect With Me
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/kulkarni-sai-charan/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
   <a href="mailto:saicharankulkarni2006@gmail.com">
-    Gmail
-  </a> |
-  <a href="https://www.instagram.com/charan__kulkarni/">
-    Instagram
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://www.instagram.com/charan__kulkarni/" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+  </a>
+  <a href="https://github.com/Saicharankulkarni" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
-
 
 ---
 
