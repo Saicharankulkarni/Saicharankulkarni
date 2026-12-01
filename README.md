@@ -43,13 +43,15 @@
 
 ### 📸 Momentra – Photography Booking Marketplace
 
-A photography booking marketplace project focused on connecting customers with photographers.
+A photography booking marketplace connecting customers with professional photographers.
 
-- Photographer discovery and portfolios.
-- Location and category-based exploration.
-- Package and pricing comparison.
-- Customer booking requests.
+**✨ Features**
+- Photographer discovery by location and category.
+- Explore photographer portfolios.
+- Compare photography packages and pricing.
+- Submit customer booking requests.
 
+**🔗 Links:** [Live Website](https://jade-hummingbird-4f0388.netlify.app/) | [GitHub Repository](https://github.com/Saicharankulkarni/Momentra)
 ---
 
 
