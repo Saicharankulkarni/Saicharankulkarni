@@ -1,4 +1,6 @@
-
+<p align="center">
+  <img src="banner.png" width="100%" alt="Sai Charan Kulkarni GitHub Banner"/>
+</p>
 <h1 align="center">Hi 👋, I'm Sai Charan Kulkarni</h1>
 
 <h3 align="center">B.Tech CSE (AI & ML) Student | GITAM University</h3>
